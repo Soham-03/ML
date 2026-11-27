@@ -171,7 +171,7 @@ else:
     # Validation check for minimum asset selection
     if len(selected_assets) < 3:
         st.warning("Please select three or more stocks to proceed")
-        st.header("Made by 50 Year old me", divider='red')
+        st.header("Retirement Goal Portfolio Optimizer", divider='red')
     else:
         # Initialize the main analysis section
         st.title("🎯 Retirement Portfolio Optimizer")
