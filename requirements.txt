@@ -1,0 +1,14 @@
+streamlit
+yfinance 
+pandas 
+numpy 
+matplotlib 
+seaborn
+skfolio
+plotly
+scikit-learn
+pandas-datareader
+scikit-opt
+cvxpy
+pymc
+scipy
