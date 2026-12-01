@@ -1655,7 +1655,7 @@ else:
                 } for d in glide_path_data])
                 
                 st.dataframe(
-                    timeline_df.style.applymap(
+                    timeline_df.style.map(
                         lambda x: 'background-color: #90EE90' if x == 'Low' else 
                                   'background-color: #FFB6C1' if x == 'High' else 
                                   'background-color: #FFD700' if x == 'Medium' else '',
