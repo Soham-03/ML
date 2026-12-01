@@ -913,13 +913,17 @@ else:
                 'Cluster': cluster_labels
             })
             
+            # Marker size must be positive: shift Sharpe so the smallest value becomes 0.1
+            sharpe_for_size = cluster_df['Sharpe Ratio'].fillna(0)
+            cluster_df['Marker Size'] = sharpe_for_size - sharpe_for_size.min() + 0.1
+
             # Visualize clusters
             fig_clusters = px.scatter(
                 cluster_df,
                 x='Risk (%)',
                 y='Return (%)',
                 color='Cluster',
-                size='Sharpe Ratio',
+                size='Marker Size',
                 title='Portfolio Clusters',
                 hover_data=['Portfolio', 'Sharpe Ratio'],
                 color_continuous_scale='Viridis'
